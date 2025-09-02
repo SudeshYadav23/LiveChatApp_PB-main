@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Opportunities</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        .header {
+            background-color: #fff;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .header span {
+            color: red;
+        }
+
+        .jobs-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+            gap: 20px;
+        }
+
+        .job-card {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 30%;
+            padding: 20px 80px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        .job-title {
+            font-weight: bold;
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .job-description {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .read-more {
+            color: red;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        @media (max-width: 1200px) {
+            .job-card {
+                width: 45%; /* Adjust to 2 cards per row on medium-sized screens */
+            }
+        }
+
+        @media (max-width: 768px) {
+            .job-card {
+                width: 90%; /* Stack cards on smaller screens */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        ARE YOU LOOKING FOR JOBS ? <br>
+        <span>WE HAVE GREAT OPPORTUNITIES FOR YOU!</span>
+    </div>
+
+    <div class="jobs-container">
+        <!-- Job Card 1 -->
+        <div class="job-card kolkata">
+            <div class="job-title">DIGITAL MARKETING EXECUTIVE & FACEBOOK ADS AT "TRULIYO DIGITAL"</div>
+            <div class="job-description">Looking for a Digital Marketing Executive focusing on Facebook Ads at Truliyo Digital</div>
+            <a href="#" class="read-more">READ MORE »</a>
+        </div>
+
+        <!-- Job Card 2 -->
+        <div class="job-card delhi">
+            <div class="job-title">DIGITAL MARKETING ASSOCIATE & INTERN AT "AAN HOSPITALITY INDIA PRIVATE LIMITED"</div>
+            <div class="job-description">Looking for a Digital Marketing Associate & Intern for our company Aan Hospitality India Private Limited</div>
+            <a href="#" class="read-more">READ MORE »</a>
+        </div>
+
+        <!-- Job Card 3 -->
+        <div class="job-card mumbai">
+            <div class="job-title">SEO TRAINEE AT "EOAN TECHNOLOGIES"</div>
+            <div class="job-description">Looking for a SEO Trainee for our company EOAN Technologies</div>
+            <a href="#" class="read-more">READ MORE »</a>
+        </div>
+
+        <!-- Job Card 4 -->
+        <div class="job-card varanasi">
+            <div class="job-title">DIGITAL MARKETING INTERN AT "SIFATBANARAS"</div>
+            <div class="job-description">Looking for a digital marketing intern for our company Sifatbanaras</div>
+            <a href="#" class="read-more">READ MORE »</a>
+        </div>
+
+        <!-- Job Card 5 -->
+        <div class="job-card faridabad">
+            <div class="job-title">SEO EXECUTIVE AT "ONETICKTECHNOLOGIES"</div>
+            <div class="job-description">Our team is looking for a Digital Marketing/SEO Executive for Faridabad Location.</div>
+            <a href="#" class="read-more">READ MORE »</a>
+        </div>
+
+        <!-- Job Card 6 -->
+        <div class="job-card lucknow">
+            <div class="job-title">SEO EXECUTIVE AT "UNIVERSITYKART"</div>
+            <div class="job-description">Our team is looking for a SEO Executive for our company Universitykart</div>
+            <a href="#" class="read-more">READ MORE »</a>
+        </div>
+    </div>
+
+</body>
+</html>
